@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "qa-guru-python-lesson16-poetry"
+version = "0.1.0"
+description = ""
+authors = ["Semin Kirill <ksyomin.sm@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+pytest = "^8.4.2"
+selene = "^1.0.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pylint (>=4.0.2,<5.0.0)"
+]
